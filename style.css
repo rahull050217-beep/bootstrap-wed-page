@@ -1,0 +1,42 @@
+:root {
+  --ink: #111;
+  --accent: #e8431f;
+}
+
+body { background: #f5f3ee; color: var(--ink); }
+
+/* Navbar */
+.navbar { background: var(--ink); }
+.navbar-brand { font-weight: 800; letter-spacing: 3px; }
+
+/* Hero */
+.hero { background: var(--ink); padding: 90px 0; }
+.hero .tag { color: var(--accent); letter-spacing: 2px; font-weight: 700; text-transform: uppercase; }
+.hero h1 { font-weight: 800; text-transform: uppercase; line-height: 1.05; }
+
+/* Buttons */
+.btn-accent {
+  background: var(--accent); border-color: var(--accent); color: #fff;
+  font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+}
+.btn-accent:hover { background: #c93513; border-color: #c93513; color: #fff; }
+
+/* Product cards */
+.card { border-radius: 0; }
+.tile {
+  background: var(--tile, #ddd);
+  aspect-ratio: 4 / 5;
+  display: grid; place-items: center;
+  font-size: 4.5rem;
+}
+.price { font-weight: 700; }
+
+/* Headings */
+.page-title { padding: 48px 0 8px; font-weight: 800; text-transform: uppercase; }
+.section-title { font-weight: 800; text-transform: uppercase; }
+.stat { font-size: 2.4rem; font-weight: 800; color: var(--accent); }
+
+/* Footer */
+footer { background: var(--ink); color: #bbb; }
+footer a { color: #fff; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
