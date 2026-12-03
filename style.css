@@ -23,12 +23,7 @@ body { background: #f5f3ee; color: var(--ink); }
 
 /* Product cards */
 .card { border-radius: 0; }
-.tile {
-  background: var(--tile, #ddd);
-  aspect-ratio: 4 / 5;
-  display: grid; place-items: center;
-  font-size: 4.5rem;
-}
+.product-img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
 .price { font-weight: 700; }
 
 /* Headings */
